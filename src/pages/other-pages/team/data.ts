@@ -6,6 +6,7 @@ import team5 from '@/assets/img/team/Dr Archana K.jpeg'
 import team6 from '@/assets/img/team/Dr Kapil Sharma.jpeg'
 import team7 from '@/assets/img/team/Dr Swathi.jpeg'
 import team8 from '@/assets/img/team/Vijender Mogili, Social Entrepreneur.jpeg'
+import mahesh from '@/assets/img/team/Mahesh Mandava.jpg'
 
 type TeamMember = {
     name: string;
@@ -53,5 +54,10 @@ export const teamData: TeamMember[] = [
         name: "Mr Vijender Mogili",
         designation: "Social Entrepreneur",
         image: team8,
+    },
+    {
+        name: "Mahesh Mandava",
+        designation: "Treasurer",
+        image: mahesh,
     }
 ];
